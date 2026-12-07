@@ -9,7 +9,7 @@
 const VIVO = {
   twitch: { canal: "mishuu716", url: "https://www.twitch.tv/mishuu716", auto: true, manual: false },
   kick:   { canal: "mishuu716", url: "https://kick.com/mishuu716", manual: false },
-  tiktok: { canal: "mishu.716", url: "https://www.tiktok.com/@mishu.716/live", manual: false }
+  tiktok: { canal: "mishu.716", url: "https://www.tiktok.com/@mishu.716/live", manual: true }
 };
 
 /* --- VIDEO DESTACADO ---
