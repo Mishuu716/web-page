@@ -14,9 +14,9 @@ const habilidades = [
 // Usa los mismos enlaces en los logos del footer de index.html.
 const canales = [
   { plataforma: "YouTube", usuario: "@mishu716", detalle: "Videos y más", url: "https://youtube.com/@mishu716", imagen: "imagenes/youtube.jpg" },
-  { plataforma: "Twitch", usuario: "mishuu716", detalle: "Directos de lunes a viernes", url: "https://www.twitch.tv/mishuu716", imagen: "imagenes/Twitch.jpg" },
-  { plataforma: "Kick", usuario: "mishuu716", detalle: "Directos y más", url: "https://kick.com/mishuu716", imagen: "imagenes/Kick.jpg" },
-  { plataforma: "TikTok", usuario: "@mishu.716", detalle: "Clips cortos", url: "https://www.tiktok.com/@mishu.716", imagen: "imagenes/Tiktok.jpg" },
+  { plataforma: "Twitch", usuario: "mishuu716", detalle: "Directos de lunes a viernes", url: "https://www.twitch.tv/mishuu716", imagen: "imagenes/twitch.jpg" },
+  { plataforma: "Kick", usuario: "mishuu716", detalle: "Directos y más", url: "https://kick.com/mishuu716", imagen: "imagenes/kick.jpg" },
+  { plataforma: "TikTok", usuario: "@mishu.716", detalle: "Clips cortos", url: "https://www.tiktok.com/@mishu.716", imagen: "imagenes/tiktok.jpg" },
   { plataforma: "Instagram", usuario: "@mishuu.2008", detalle: "Fotos, historias y avisos", url: "https://instagram.com/mishuu.2008", imagen: "imagenes/instagram.jpg" },
   { plataforma: "X", usuario: "@mishu716", detalle: "Noticias y avisos", url: "https://x.com/mishu716", imagen: "imagenes/x.jpg" },
   { plataforma: "Discord", usuario: "Comunidad Gatuna adicta a juegos", detalle: "Únete al servidor, chatea y entérate de todo", url: "https://discord.gg/n2pxqtDRaW", imagen: "imagenes/discord.png" }
