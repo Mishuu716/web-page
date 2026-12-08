@@ -1,0 +1,5 @@
+/* Estilo del gatito Tuxedo oneko para La cueva de Mishu */
+#oneko {
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 4px rgba(0, 230, 118, 0.35));
+}
