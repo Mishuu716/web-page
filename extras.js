@@ -7,7 +7,7 @@
    Kick y TikTok no permiten consultarse desde una página web sin servidor, así que en esas dos se usa solo el
    modo manual: cámbialo a true al empezar el directo y a false al terminar. */
 const VIVO = {
-  twitch: { canal: "mishuu716", url: "https://www.twitch.tv/mishuu716", auto: true, manual: true },
+  twitch: { canal: "mishuu716", url: "https://www.twitch.tv/mishuu716", auto: true, manual: false },
   kick:   { canal: "mishuu716", url: "https://kick.com/mishuu716", manual: true },
   tiktok: { canal: "mishu.716", url: "https://www.tiktok.com/@mishu.716/live", manual: true }
 };
